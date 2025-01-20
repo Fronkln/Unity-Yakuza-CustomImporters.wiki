@@ -12,7 +12,9 @@
 ![](https://github.com/Fronkln/Unity-Yakuza-CustomImporters/blob/main/coll_tutorial3.PNG)<br>
 ![](https://github.com/Fronkln/Unity-Yakuza-CustomImporters/blob/main/coll_tutorial4.PNG)<br>
 ![](https://github.com/Fronkln/Unity-Yakuza-CustomImporters/blob/main/coll_tutorial5.PNG)<br>
-<br><br><br><br><br><br>
+<br><br>
+# Video Tutorial Of Generating Custom Collision From Mesh<br>
+[Video](https://www.youtube.com/watch?v=Nmh3CVkAb_k)<br><br><br><br>
 ### Work in progress page. Some IMPORTANT notes:
 
 1. X Scale of the imported GCT must be made negative for OOE/OE (-1, 1, 1) and positive for DE (1,1,1)

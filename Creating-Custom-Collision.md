@@ -4,7 +4,8 @@
 3) Add "GCT Export Data Custom" component to any meshes you want. This could be as simple as a basic cube or an entire mesh of a map. You don't have to touch most settings other than "Material Type"<br>
 4) Make sure the meshes you want to generate a collision for is a child of the imported GCT<br>
 5) Click on the GCT object, adjust export path and press export<br>
-6) Enjoy<br>
+6) Enjoy<br><br>
+**Protip: You can place the GMD on the scene as well to make collision editing much easier**<br>
 ![](https://github.com/Fronkln/Unity-Yakuza-CustomImporters/blob/main/coll_tutorial1.PNG)<br>
 ![](https://github.com/Fronkln/Unity-Yakuza-CustomImporters/blob/main/coll_tutorial1.PNG)<br>
 ![](https://github.com/Fronkln/Unity-Yakuza-CustomImporters/blob/main/coll_tutorial2.PNG)<br>

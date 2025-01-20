@@ -1,4 +1,17 @@
-Work in progress page. Some notes:
+# **Step By Step**
+1) Put the SCT/GCT into Unity, it will be imported automatically
+2) Place it into the scene
+3) Add "GCT Export Data Custom" component to any meshes you want. This could be as simple as a basic cube or an entire mesh of a map. You don't have to touch most settings other than "Material Type"
+4) Make sure the meshes you want to generate a collision for is a child of the imported GCT
+5) Click on the GCT object, adjust export path and press export
+6) Enjoy
+
+<br><br><br><br><br><br>
+### Work in progress page. Some IMPORTANT notes:
 
 1. X Scale of the imported GCT must be made negative for OOE/OE (-1, 1, 1) and positive for DE (1,1,1)
 2. Collisions wont work beyond the extents of the map/node AABox (super important pitfall)
+
+<br>
+![Image](https://github.com/Fronkln/Unity-Yakuza-CustomImporters/blob/main/coll_tutorial1.PNG)
+![Image](https://github.com/Fronkln/Unity-Yakuza-CustomImporters/blob/main/coll_tutorial1.PNG)

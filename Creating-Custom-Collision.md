@@ -1,20 +1,16 @@
 # **Step By Step**
-1) Put the SCT/GCT into Unity, it will be imported automatically
-2) Place it into the scene
-3) Add "GCT Export Data Custom" component to any meshes you want. This could be as simple as a basic cube or an entire mesh of a map. You don't have to touch most settings other than "Material Type"
-4) Make sure the meshes you want to generate a collision for is a child of the imported GCT
-5) Click on the GCT object, adjust export path and press export
-6) Enjoy
-<br>
-![](https://github.com/Fronkln/Unity-Yakuza-CustomImporters/blob/main/coll_tutorial1.PNG)
-<br>
-![](https://github.com/Fronkln/Unity-Yakuza-CustomImporters/blob/main/coll_tutorial2.PNG)
-<br>
-![](https://github.com/Fronkln/Unity-Yakuza-CustomImporters/blob/main/coll_tutorial3.PNG)
-<br>
-![](https://github.com/Fronkln/Unity-Yakuza-CustomImporters/blob/main/coll_tutorial4.PNG)
-<br>
-![](https://github.com/Fronkln/Unity-Yakuza-CustomImporters/blob/main/coll_tutorial5.PNG)
+1) Put the SCT/GCT into Unity, it will be imported automatically<br>
+2) Place it into the scene<br>
+3) Add "GCT Export Data Custom" component to any meshes you want. This could be as simple as a basic cube or an entire mesh of a map. You don't have to touch most settings other than "Material Type"<br>
+4) Make sure the meshes you want to generate a collision for is a child of the imported GCT<br>
+5) Click on the GCT object, adjust export path and press export<br>
+6) Enjoy<br>
+![](https://github.com/Fronkln/Unity-Yakuza-CustomImporters/blob/main/coll_tutorial1.PNG)<br>
+![](https://github.com/Fronkln/Unity-Yakuza-CustomImporters/blob/main/coll_tutorial1.PNG)<br>
+![](https://github.com/Fronkln/Unity-Yakuza-CustomImporters/blob/main/coll_tutorial2.PNG)<br>
+![](https://github.com/Fronkln/Unity-Yakuza-CustomImporters/blob/main/coll_tutorial3.PNG)<br>
+![](https://github.com/Fronkln/Unity-Yakuza-CustomImporters/blob/main/coll_tutorial4.PNG)<br>
+![](https://github.com/Fronkln/Unity-Yakuza-CustomImporters/blob/main/coll_tutorial5.PNG)<br>
 <br><br><br><br><br><br>
 ### Work in progress page. Some IMPORTANT notes:
 

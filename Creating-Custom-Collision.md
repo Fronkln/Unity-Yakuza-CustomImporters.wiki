@@ -19,4 +19,5 @@
 
 1. X Scale of the imported GCT must be made negative for OOE/OE (-1, 1, 1) and positive for DE (1,1,1)
 2. Collisions wont work beyond the extents of the map/node AABox (super important pitfall)
-
+3. Don't delete the first shape in a SCT. It usually holds important Node AABox data, just move it to a place the player cant reach
+4. Change SCT bounds to 9999, 9999, 999 and the first shape's Node AABox extents to 9999, 9999, 9999 to fix issues related to going out of collision bounds

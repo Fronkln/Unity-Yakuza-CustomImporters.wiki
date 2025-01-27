@@ -1,1 +1,1 @@
-Welcome to the Unity-Yakuza-CustomImporters wiki!
+Check the sidebars for guide on how to use these

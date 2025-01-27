@@ -1,0 +1,1 @@
+Drag and drop the GMD to your project
